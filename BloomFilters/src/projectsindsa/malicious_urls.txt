@@ -1,0 +1,42 @@
+http://malware-example.test/login
+http://phishing-example.test/verify
+http://dangerous-site.test/pay
+http://bad-actor.test/redirect
+http://evil-site.test/steal
+http://suspicious-example.test/confirm
+http://malicious-login.test/account
+http://fakebank.test/signin
+http://update-checker.test/patch
+http://infected-file.test/download
+http://clickfraud.test/click
+http://credential-harvest.test/form
+http://trojan-host.test/install
+http://ransomware.test/decrypt
+http://spyware-example.test/collect
+http://botnet-control.test/command
+http://adware-host.test/ads
+http://exploit-kit.test/run
+http://xss-demo.test/payload
+http://sql-inject.test/query
+http://redirect-loop.test/out
+http://spearphish.test/invite
+http://spoofed-domain.test/login
+http://credential-stealer.test/submit
+http://session-hijack.test/token
+http://drive-by-download.test/get
+http://typo-squat.test/home
+http://malvertising.test/ad
+http://fake-update.test/flash
+http://apk-drop.test/install
+http://malware-example.test/login
+http://bank-login-test.test/signin
+http://account.verify-pay.test/confirm
+http://199.88.77.66/admin/login
+SUSPICIOUS	http://www.ghgj.login.update.com/	65	2025-10-08T17:59:47.352315Z
+SAFE	http://www.google.com/	0	2025-10-08T18:00:04.629803800Z
+SUSPICIOUS	http://werty.login.update.com/	65	2025-10-08T18:07:07.568416300Z
+SAFE	http://youtube.com/	0	2025-10-08T18:07:54.945890100Z
+SUSPICIOUS	http://qwertyuio.login.update.com/	65	2025-10-08T18:50:42.898291Z
+SAFE	http://asdf.update.com/	20	2025-10-08T18:56:45.651888600Z
+SAFE	https://www.google.com/	0	2025-10-09T08:05:19.651401500Z
+SAFE	https://www.youtube.com/	0	2025-10-09T08:05:50.938296Z

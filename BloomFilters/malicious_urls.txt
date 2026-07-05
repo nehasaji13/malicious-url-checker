@@ -1,0 +1,5 @@
+http://malware-example.test/login
+http://phishing-example.test/verify
+http://dangerous-site.test/pay
+http://bad-actor.test/redirect
+http://evil-site.test/steal
